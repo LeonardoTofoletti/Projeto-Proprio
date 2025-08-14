@@ -1,0 +1,115 @@
+:root {
+    --cor-botão: #2b7dfa;
+    --texto-login: #333;
+    --font-principal: ui-sans-serif,system-ui;
+    --hover: #1f5bb5;
+    --cor-primaria: rgb(255, 255, 255);
+    --cor-borda: #2b7dfa;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    background-image: url(FundoLogin.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    display: flex;
+    justify-content: center; 
+    align-items: center;  
+    font-family: var(--font-principal);
+}
+
+h1 {
+    color: var(--texto-login);
+    margin-bottom: 0.7em;
+    font-size: 3em;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1.5em 2em;
+    background-color: var(--cor-primaria);
+    border-radius: 1.875em;
+    border-top: 2px solid var(--cor-borda);
+    border-bottom: 2px solid var(--cor-borda);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+form:hover {
+    box-shadow: 0 4px 20px rgba(0,0,0,.2980392157);
+    margin: -5px 0 5px 0;
+}
+input:focus, input:focus{
+    border-color: var(--cor-borda);
+}
+
+input, textarea, button {
+    display: block;
+    margin-bottom: 2em;
+    padding: 15px;
+    width: 370px;
+    border-radius: 15px;
+    border: 1px solid #acacac;
+    box-sizing: border-box;
+    outline: none;
+    background-color: var(--cor-primaria);
+}
+
+button {
+    padding: 1em;
+    background-color: var(--cor-botão);
+    color: var(--cor-primaria);
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background-color 0.3s ease;
+    margin-top: 3.125em;
+}
+
+button:hover {
+    background-color: var(--hover);
+}
+
+.botao_entrar {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.inputBox {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    margin-top: 16px;
+}
+.inputBox.animatedLabel input:-webkit-autofill, .inputBox.animatedLabel input:-webkit-autofill:focus, .inputBox.animatedLabel input:-webkit-autofill:hover, .inputBox.animatedLabel input:-webkit-autofill:active, .inputBox.animatedLabel select:-webkit-autofill, .inputBox.animatedLabel select:-webkit-autofill:focus, .inputBox.animatedLabel select:-webkit-autofill:hover, .inputBox.animatedLabel select:-webkit-autofill:active {
+    -webkit-box-shadow:0 0 0 1000px #fff inset !important;
+}
+
+.inputBox input:focus, .inputBox select:focus {
+    border-color: #0078b4;
+}
+
+.inputBox.animatedLabel input:focus+label, .inputBox.animatedLabel input:hover+label, .inputBox.animatedLabel input:-webkit-autofill+label, .inputBox.animatedLabel input:-webkit-autofill:focus+label, .inputBox.animatedLabel input:-webkit-autofill:hover+label, .inputBox.animatedLabel input:-webkit-autofill:active+label, .inputBox.animatedLabel input:not(:placeholder-shown)+label, .inputBox.animatedLabel select:focus+label, .inputBox.animatedLabel select:hover+label, .inputBox.animatedLabel select:-webkit-autofill+label, .inputBox.animatedLabel select:-webkit-autofill:focus+label, .inputBox.animatedLabel select:-webkit-autofill:hover+label, .inputBox.animatedLabel select:-webkit-autofill:active+label, .inputBox.animatedLabel select:not(:placeholder-shown)+label {
+    top: -10px;
+    left: 8px;
+    background-color: var(--cor-primaria);
+}
+.inputBox.animatedLabel label {
+    position: absolute;
+    font-size: 1rem;
+    transition: all 2s ease;
+    pointer-events: none;
+    z-index: 1;
+}
